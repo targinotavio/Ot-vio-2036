@@ -6,6 +6,7 @@ body {
     margin: 20px auto;
     padding: 20px;
     border: 1px solid #999999;
+    text-align: center;
 }
 
 h1 {
@@ -28,4 +29,17 @@ table {
 td th {
     border: 1px solid #999999;
     padding: 6ch;
+}
+
+ul li {
+        list-style-position: inside;
+}
+
+.header {
+    text-align: start;
+    flex-direction: row;
+}
+
+nav ul li {
+    display: inline;
 }
